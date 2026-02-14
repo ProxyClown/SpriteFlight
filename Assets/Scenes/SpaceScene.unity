@@ -445,6 +445,52 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 491c5926abc9f324a9c73eabf71805d0, type: 3}
+--- !u!1 &234149172
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 234149174}
+  - component: {fileID: 234149173}
+  m_Layer: 0
+  m_Name: ObjectPool
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &234149173
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 234149172}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 014bc7e1679b16c4e858b20c69b8f942, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  bulletPrefab: {fileID: 9129749214398496912, guid: b88ca1af900e02240a113fd639395a1d, type: 3}
+  amountToPool: 20
+--- !u!4 &234149174
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 234149172}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.56065, y: 0.86441, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &364945663
 GameObject:
   m_ObjectHideFlags: 0
@@ -601,7 +647,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &506126602
 Transform:
   m_ObjectHideFlags: 0
@@ -1054,6 +1100,60 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 491c5926abc9f324a9c73eabf71805d0, type: 3}
+--- !u!1 &693251120
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 693251122}
+  - component: {fileID: 693251121}
+  m_Layer: 0
+  m_Name: SpawnManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &693251121
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 693251120}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb35175c2a8aa1c4da4eed308a9206ee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  asteroidPrefabs:
+  - {fileID: 1567197447321264091, guid: a16638db5f2d1b340906a962d25c81f6, type: 3}
+  - {fileID: 4354346649590937916, guid: 491c5926abc9f324a9c73eabf71805d0, type: 3}
+  arenaX: 10
+  arenaY: 5
+  startInterval: 1.4
+  minInterval: 0.4
+  startSpeed: 2
+  maxSpeed: 6
+  timeToMaxDifficulty: 30
+--- !u!4 &693251122
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 693251120}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.24059, y: -0.71067, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &717834857
 GameObject:
   m_ObjectHideFlags: 0
@@ -1486,7 +1586,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1158303186
 Transform:
   m_ObjectHideFlags: 0
@@ -1525,7 +1625,7 @@ GameObject:
   - component: {fileID: 1539590964}
   m_Layer: 0
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1613,8 +1713,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fb6c4321d7c65334a9cb78fd1cf508f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  moveSpeed: 5
+  turnSpeed: 180
+  minX: -8.5
+  maxX: 8
+  minY: -5
+  maxY: 5
+  pool: {fileID: 234149173}
+  bulletSpawnOffset: 1.2
   boomParticle: {fileID: 4233543529378817778, guid: e087e63abdaee1142bc3e0a9d14d2946, type: 3}
-  thrustForce: 1
+  thrustParticle: {fileID: 0}
   boomSound: {fileID: 8300000, guid: eabc2a69841455d4fabe82df4e890046, type: 3}
 --- !u!50 &1539590962
 Rigidbody2D:
@@ -2551,3 +2659,5 @@ SceneRoots:
   - {fileID: 506126602}
   - {fileID: 2146472774}
   - {fileID: 207872885}
+  - {fileID: 234149174}
+  - {fileID: 693251122}
